@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "fitatu": {
+      "command": "python",
+      "args": ["mcp_fitatu_server.py"],
+      "cwd": "/workspace",
+      "env": {
+        "FITATU_USERNAME": "",
+        "FITATU_PASSWORD": ""
+      }
+    }
+  }
+}
